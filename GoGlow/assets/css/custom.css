@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --color-blush: #f3d8d0;
+  --color-blush-light: #faf0ed;
+  --color-blush-soft: #fcf6f4;
+  --color-rose-gold: #c59b93;
+  --color-rose-gold-dark: #b07c72;
+  --color-deep-charcoal: #1e1e24;
+  --color-charcoal-light: #2c2c35;
+  --color-pearl: #faf8f5;
+  --color-gold-accent: #d4af37;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--color-pearl);
+  color: var(--color-deep-charcoal);
+  overflow-x: hidden;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Premium Glassmorphism */
+.bg-glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.bg-glass-dark {
+  background: rgba(30, 30, 36, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Luxury Soft Gradients */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #dfbca3 0%, #c59b93 50%, #ab7b72 100%);
+}
+
+.bg-charcoal-gradient {
+  background: linear-gradient(135deg, #2c2c35 0%, #1e1e24 100%);
+}
+
+.bg-blush-gradient {
+  background: linear-gradient(185deg, #faf0ed 0%, #fcf6f4 100%);
+}
+
+/* Premium Micro-Animations */
+@keyframes soft-glow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(197, 155, 147, 0.2);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(197, 155, 147, 0.5);
+    transform: scale(1.02);
+  }
+}
+
+.animate-soft-glow {
+  animation: soft-glow 4s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 5s infinite ease-in-out;
+}
+
+/* Card hover scaling & shadow */
+.hover-card-premium {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-card-premium:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -15px rgba(197, 155, 147, 0.25);
+  border-color: var(--color-rose-gold);
+}
+
+/* Scroll reveal utility classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Timeline Custom Styles */
+.timeline-dot::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  background-color: var(--color-rose-gold);
+  border-radius: 50%;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}

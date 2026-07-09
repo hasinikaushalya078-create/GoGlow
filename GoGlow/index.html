@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Go Glow | Personalized Beauty & Lifestyle Concierge Sri Lanka</title>
+  <meta name="description" content="Exclusive beauty, styling, and lifestyle concierge for modern professional women, brides-to-be, and working mothers in Sri Lanka. Get objective, multi-brand recommendations.">
+  
+  <!-- Tailwind CSS v4 Play CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <!-- Custom Style Configuration for Tailwind v4 -->
+  <style type="text/tailwindcss">
+    @theme {
+      --color-blush: #f3d8d0;
+      --color-blush-light: #faf0ed;
+      --color-blush-soft: #fcf6f4;
+      --color-rose-gold: #c59b93;
+      --color-rose-gold-dark: #b07c72;
+      --color-deep-charcoal: #1e1e24;
+      --color-charcoal-light: #2c2c35;
+      --color-pearl: #faf8f5;
+      --color-gold-accent: #d4af37;
+    }
+  </style>
+
+  <!-- Local Custom CSS -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-pearl text-deep-charcoal antialiased selection:bg-blush selection:text-deep-charcoal">
+
+  <!-- ==================== HEADER / NAVIGATION ==================== -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-5 bg-transparent">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center space-x-2">
+        <span class="font-serif text-2xl lg:text-3xl font-bold tracking-wider text-deep-charcoal">
+          Go Glow<span class="text-rose-gold-dark">.</span>
+        </span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-widest uppercase">
+        <a href="#advantage" class="hover:text-rose-gold duration-200">The Advantage</a>
+        <a href="#services" class="hover:text-rose-gold duration-200">Services</a>
+        <a href="#how-it-works" class="hover:text-rose-gold duration-200">How It Works</a>
+        <a href="#pricing" class="hover:text-rose-gold duration-200">Pricing</a>
+        <a href="#reviews" class="hover:text-rose-gold duration-200">Reviews</a>
+        <a href="#inquiry" class="hover:text-rose-gold duration-200">Inquire</a>
+      </nav>
+
+      <!-- CTA Button (Desktop) -->
+      <div class="hidden md:block">
+        <a href="#inquiry" class="border border-rose-gold text-rose-gold-dark hover:bg-rose-gold hover:text-white px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300">
+          Book Consultation
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-deep-charcoal focus:outline-none" aria-label="Toggle Menu">
+        <svg class="burger-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+        <svg class="close-icon w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-pearl/98 border-b border-blush w-full absolute left-0 top-full py-6 px-8 flex flex-col space-y-4 text-center text-sm font-medium tracking-widest uppercase shadow-xl transition-all duration-300">
+      <a href="#advantage" class="py-2 hover:text-rose-gold">The Advantage</a>
+      <a href="#services" class="py-2 hover:text-rose-gold">Services</a>
+      <a href="#how-it-works" class="py-2 hover:text-rose-gold">How It Works</a>
+      <a href="#pricing" class="py-2 hover:text-rose-gold">Pricing</a>
+      <a href="#reviews" class="py-2 hover:text-rose-gold">Reviews</a>
+      <a href="#inquiry" class="py-2 hover:text-rose-gold">Inquire</a>
+      <a href="#inquiry" class="bg-rose-gold text-white py-3 rounded-full text-xs font-semibold tracking-wider">
+        Book Consultation
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative min-h-screen flex items-center pt-24 overflow-hidden bg-deep-charcoal">
+    <!-- Hero Background Image with Premium Multi-layer Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img src="assets/images/hero_lifestyle.jpg" alt="Elegant beauty styling penthouse Colombo" class="w-full h-full object-cover object-center opacity-85">
+      <!-- Dark gradient overlay to guarantee text readability -->
+      <div class="absolute inset-0 bg-gradient-to-r from-deep-charcoal via-deep-charcoal/90 to-deep-charcoal/30 md:via-deep-charcoal/70 md:to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-deep-charcoal via-transparent to-deep-charcoal/45"></div>
+    </div>
+
+    <!-- Content Container -->
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full relative z-10 py-16">
+      <div class="max-w-2xl text-white">
+        <!-- Floating Tagline -->
+        <span class="inline-block bg-rose-gold/20 border border-rose-gold/30 text-rose-gold px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest mb-6 animate-pulse">
+          Sri Lanka's Premier Lifestyle Agency
+        </span>
+        
+        <!-- Main Headline -->
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight mb-6">
+          Your Personal Beauty &amp; <br class="hidden sm:inline">Lifestyle Concierge
+        </h1>
+        
+        <!-- Sub-headline -->
+        <p class="text-base sm:text-lg text-pearl/80 font-light tracking-wide leading-relaxed mb-10 max-w-xl">
+          Simplifying beauty, styling, and wellness for corporate executives, brides-to-be, and working mothers in Sri Lanka. Enjoy stress-free, multi-brand curation tailored entirely to you.
+        </p>
+        
+        <!-- Call to Action Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#inquiry" class="bg-rose-gold hover:bg-rose-gold-dark text-white font-semibold uppercase tracking-wider text-xs px-8 py-4.5 rounded-full text-center shadow-lg transition-all duration-300 animate-soft-glow">
+            Get Your Free First Consultation
+          </a>
+          <a href="#advantage" class="border border-white/40 hover:border-white text-white hover:bg-white/5 font-semibold uppercase tracking-wider text-xs px-8 py-4.5 rounded-full text-center transition-all duration-300">
+            Explore The Advantage
+          </a>
+        </div>
+
+        <!-- Trust Indicators -->
+        <div class="mt-16 grid grid-cols-3 gap-6 border-t border-white/10 pt-8 max-w-md text-left">
+          <div>
+            <p class="font-serif text-2xl font-bold text-rose-gold">100%</p>
+            <p class="text-xs text-pearl/60 uppercase tracking-wider mt-1">Independent Advice</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl font-bold text-rose-gold">30+</p>
+            <p class="text-xs text-pearl/60 uppercase tracking-wider mt-1">Premium Partners</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl font-bold text-rose-gold">50+</p>
+            <p class="text-xs text-pearl/60 uppercase tracking-wider mt-1">Glow Members</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Elegant Bottom Wave Indicator -->
+    <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-pearl to-transparent pointer-events-none"></div>
+  </section>
+
+  <!-- ==================== THE INDEPENDENT ADVANTAGE ==================== -->
+  <section id="advantage" class="py-24 lg:py-32 bg-pearl relative">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+        <span class="text-xs font-semibold uppercase tracking-widest text-rose-gold-dark mb-3 block">Why Choose Go Glow?</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-deep-charcoal mb-5">
+          The Independent Concierge Advantage
+        </h2>
+        <div class="w-12 h-0.5 bg-rose-gold mx-auto mb-6"></div>
+        <p class="text-base text-charcoal-light font-light tracking-wide max-w-2xl mx-auto">
+          Unlike sales-driven salons or single-brand promoters, Go Glow represents <span class="font-medium text-rose-gold-dark">you</span>. We offer zero-bias, multi-brand recommendations designed around your lifestyle, budget, and body signature.
+        </p>
+      </div>
+
+      <!-- Comparison Grid -->
+      <div class="grid md:grid-cols-2 gap-8 lg:gap-12 reveal">
+        
+        <!-- Left: Traditional Salons -->
+        <div class="bg-white border border-blush/60 rounded-3xl p-8 lg:p-12 shadow-sm relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-red-500/5 rounded-bl-full flex items-center justify-center">
+            <i data-lucide="x-circle" class="text-red-500/30 w-8 h-8"></i>
+          </div>
+          
+          <h3 class="font-serif text-xl font-bold text-deep-charcoal mb-2">Traditional Salons &amp; Spa Visits</h3>
+          <p class="text-xs text-red-500 font-medium uppercase tracking-widest mb-6">The Standard Route</p>
+          
+          <ul class="space-y-4">
+            <li class="flex items-start">
+              <i data-lucide="x" class="text-red-500 w-5 h-5 mr-3 shrink-0 mt-0.5"></i>
+              <span class="text-sm text-charcoal-light font-light leading-relaxed">
+                <strong>Sales-Driven Bias:</strong> Push specific in-house brands they retail, regardless of whether it fits your skin or hair type.
+              </span>
+            </li>
+            <li class="flex items-start">
+              <i data-lucide="x" class="text-red-500 w-5 h-5 mr-3 shrink-0 mt-0.5"></i>
+              <span class="text-sm text-charcoal-light font-light leading-relaxed">
+                <strong>Time Consuming:</strong> You manage bookings, coordinate timelines, and handle back-and-forth phone calls with multiple outlets.
+              </span>
+            </li>
+            <li class="flex items-start">
+              <i data-lucide="x" class="text-red-500 w-5 h-5 mr-3 shrink-0 mt-0.5"></i>
+              <span class="text-sm text-charcoal-light font-light leading-relaxed">
+                <strong>One-Size-Fits-All:</strong> Standard menu treatments that do not integrate nutrition, wellness, or long-term wardrobe styling.
+              </span>
+            </li>
+            <li class="flex items-start">
+              <i data-lucide="x" class="text-red-500 w-5 h-5 mr-3 shrink-0 mt-0.5"></i>
+              <span class="text-sm text-charcoal-light font-light leading-relaxed">
+                <strong>No Consistency:</strong> Changing staff and therapists means you explain your preferences and history again every single visit.
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right: The Go Glow Advantage -->
+        <div class="bg-blush-soft border border-rose-gold/60 rounded-3xl p-8 lg:p-12 shadow-md relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-rose-gold/10 rounded-bl-full flex items-center justify-center">
+            <i data-lucide="check-circle-2" class="text-rose-gold-dark w-8 h-8"></i>
+          </div>
+          
+          <h3 class="font-serif text-xl font-bold text-deep-charcoal mb-2">The Go Glow Concierge</h3>
+          <p class="text-xs text-rose-gold-dark font-medium uppercase tracking-widest mb-6">The Elevated Alternative</p>
+          
+          <ul class="space-y-4">
+            <li class="flex items-start">
+              <i data-lucide="check" class="text-rose-gold-dark w-5 h-5 mr-3 shrink-0 mt-0.5"></i>
+              <span class="text-sm text-charcoal-light font-light leading-relaxed">
+                <strong>100% Objective Advocacy:</strong> We do not sell salon services. We select the best dermatologists, stylists, and products purely for you.
+              </span>
+            </li>
+            <li class="flex items-start">
+              <i data-lucide="check" class="text-rose-gold-dark w-5 h-5 mr-3 shrink-0 mt-0.5"></i>
+              <span class="text-sm text-charcoal-light font-light leading-relaxed">
+                <strong>Seamless Auto-Coordination:</strong> Single point of contact. We schedule bookings, reserve VIP treatment slots, and manage changes.
+              </span>
+            </li>
+            <li class="flex items-start">
+              <i data-lucide="check" class="text-rose-gold-dark w-5 h-5 mr-3 shrink-0 mt-0.5"></i>
+              <span class="text-sm text-charcoal-light font-light leading-relaxed">
+                <strong>Full-Spectrum Styling:</strong> Seamless blending of skincare, salon schedules, wardrobe preparation, and partner wellness programs.
+              </span>
+            </li>
+            <li class="flex items-start">
+              <i data-lucide="check" class="text-rose-gold-dark w-5 h-5 mr-3 shrink-0 mt-0.5"></i>
+              <span class="text-sm text-charcoal-light font-light leading-relaxed">
+                <strong>Your Personal Beauty Log:</strong> A dedicated aesthetic history kept on our database so your styles and formulas are always consistent.
+              </span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OUR SERVICES ==================== -->
+  <section id="services" class="py-24 lg:py-32 bg-white relative">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+        <span class="text-xs font-semibold uppercase tracking-widest text-rose-gold-dark mb-3 block">Expert Curation</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-deep-charcoal mb-5">
+          Personalized Styling &amp; Lifestyle Services
+        </h2>
+        <div class="w-12 h-0.5 bg-rose-gold mx-auto mb-6"></div>
+        <p class="text-base text-charcoal-light font-light tracking-wide max-w-2xl mx-auto">
+          From executive wardrobe overhauls to tailored pre-wedding countdowns, we organize every detail so you can focus on making your mark.
+        </p>
+      </div>
+
+      <!-- Services 3x3 Grid -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 reveal">
+        
+        <!-- Service 1: Beauty Consultation -->
+        <div class="hover-card-premium bg-pearl border border-blush/40 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-blush-light flex items-center justify-center text-rose-gold-dark mb-6">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-3">Beauty Consultation</h3>
+            <p class="text-sm text-charcoal-light font-light leading-relaxed">
+              Objective audits of salons, dermatologist recommendations, custom clinical skincare, and luxury haircare formulations suited for your unique profile.
+            </p>
+          </div>
+          <div class="mt-6 border-t border-blush/30 pt-4">
+            <span class="text-xs font-semibold text-rose-gold-dark uppercase tracking-wider">Skincare, Salons &amp; Haircare</span>
+          </div>
+        </div>
+
+        <!-- Service 2: Appointment Management -->
+        <div class="hover-card-premium bg-pearl border border-blush/40 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-blush-light flex items-center justify-center text-rose-gold-dark mb-6">
+              <i data-lucide="calendar" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-3">Appointment Management</h3>
+            <p class="text-sm text-charcoal-light font-light leading-relaxed">
+              End-to-end salon, spa, and expert dermatologist booking. We secure prioritized VIP slots, handle cancellations, and coordinate reschedule requests seamlessly.
+            </p>
+          </div>
+          <div class="mt-6 border-t border-blush/30 pt-4">
+            <span class="text-xs font-semibold text-rose-gold-dark uppercase tracking-wider">Calendar Curation &amp; Bookings</span>
+          </div>
+        </div>
+
+        <!-- Service 3: Personal Styling -->
+        <div class="hover-card-premium bg-pearl border border-blush/40 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-blush-light flex items-center justify-center text-rose-gold-dark mb-6">
+              <i data-lucide="palette" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-3">Personal Styling</h3>
+            <p class="text-sm text-charcoal-light font-light leading-relaxed">
+              Find your unique visual identity. Includes professional makeup curation, daily hair aesthetics, and tailored appearance guides designed for executive presence.
+            </p>
+          </div>
+          <div class="mt-6 border-t border-blush/30 pt-4">
+            <span class="text-xs font-semibold text-rose-gold-dark uppercase tracking-wider">Aesthetic &amp; Grooming Blueprint</span>
+          </div>
+        </div>
+
+        <!-- Service 4: Wardrobe Planning -->
+        <div class="hover-card-premium bg-pearl border border-blush/40 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-blush-light flex items-center justify-center text-rose-gold-dark mb-6">
+              <i data-lucide="shirt" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-3">Wardrobe Planning</h3>
+            <p class="text-sm text-charcoal-light font-light leading-relaxed">
+              Look immaculate for high-profile business negotiations, local weddings, media events, and grand corporate functions. We match styles to themes effortlessly.
+            </p>
+          </div>
+          <div class="mt-6 border-t border-blush/30 pt-4">
+            <span class="text-xs font-semibold text-rose-gold-dark uppercase tracking-wider">Office Wear &amp; High-Profile Events</span>
+          </div>
+        </div>
+
+        <!-- Service 5: Event Preparation Timelines -->
+        <div class="hover-card-premium bg-pearl border border-blush/40 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-blush-light flex items-center justify-center text-rose-gold-dark mb-6">
+              <i data-lucide="clock" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-3">Event Prep Timelines</h3>
+            <p class="text-sm text-charcoal-light font-light leading-relaxed">
+              Structured count-downs for brides-to-be, keynote presenters, and hosts. We coordinate dermatological treatments and styling trials so you shine on target.
+            </p>
+          </div>
+          <div class="mt-6 border-t border-blush/30 pt-4">
+            <span class="text-xs font-semibold text-rose-gold-dark uppercase tracking-wider">Countdown Scheduling</span>
+          </div>
+        </div>
+
+        <!-- Service 6: Personal Shopping Assistance -->
+        <div class="hover-card-premium bg-pearl border border-blush/40 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-blush-light flex items-center justify-center text-rose-gold-dark mb-6">
+              <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-3">Personal Shopping Assistance</h3>
+            <p class="text-sm text-charcoal-light font-light leading-relaxed">
+              Accompanied shopping sessions or remote acquisition of items. We source designer clothing, accessories, and hard-to-find luxury cosmetics on your behalf.
+            </p>
+          </div>
+          <div class="mt-6 border-t border-blush/30 pt-4">
+            <span class="text-xs font-semibold text-rose-gold-dark uppercase tracking-wider">Bespoke Sourcing</span>
+          </div>
+        </div>
+
+        <!-- Service 7: Monthly Beauty Maintenance -->
+        <div class="hover-card-premium bg-pearl border border-blush/40 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-blush-light flex items-center justify-center text-rose-gold-dark mb-6">
+              <i data-lucide="calendar-check" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-3">Monthly Maintenance</h3>
+            <p class="text-sm text-charcoal-light font-light leading-relaxed">
+              Continuous, organized schedules that group routine services (waxing, nails, hair color roots, facials) into hyper-efficient blocks that respect your busy calendar.
+            </p>
+          </div>
+          <div class="mt-6 border-t border-blush/30 pt-4">
+            <span class="text-xs font-semibold text-rose-gold-dark uppercase tracking-wider">Routine Efficiency</span>
+          </div>
+        </div>
+
+        <!-- Service 8: Lifestyle Coordination -->
+        <div class="hover-card-premium bg-pearl border border-blush/40 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-full bg-blush-light flex items-center justify-center text-rose-gold-dark mb-6">
+              <i data-lucide="heart" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-3">Lifestyle Coordination</h3>
+            <p class="text-sm text-charcoal-light font-light leading-relaxed">
+              We connect you with certified local fitness coaches, top-tier nutritionists, spa partners, and health practitioners, incorporating holistic health into your calendar.
+            </p>
+          </div>
+          <div class="mt-6 border-t border-blush/30 pt-4">
+            <span class="text-xs font-semibold text-rose-gold-dark uppercase tracking-wider">Fitness &amp; Wellness Network</span>
+          </div>
+        </div>
+
+        <!-- Card 9: Interactive Next Step Card -->
+        <div class="bg-charcoal-gradient rounded-2xl p-8 text-white flex flex-col justify-between shadow-lg relative overflow-hidden">
+          <div class="absolute -right-16 -bottom-16 w-48 h-48 bg-rose-gold/10 rounded-full border border-rose-gold/20"></div>
+          <div>
+            <span class="text-xs text-rose-gold uppercase tracking-widest font-semibold block mb-2">Ready to Start?</span>
+            <h3 class="font-serif text-2xl font-semibold mb-4 leading-snug">Let's Design Your Custom Experience</h3>
+            <p class="text-sm text-pearl/70 font-light leading-relaxed">
+              Get an aesthetic blueprint crafted around your profession, timeline, and exact style preferences.
+            </p>
+          </div>
+          <div class="mt-8 z-10">
+            <a href="#inquiry" class="inline-flex items-center text-xs font-semibold uppercase tracking-wider text-rose-gold hover:text-white transition-colors duration-200">
+              Claim Free Assessment <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOW IT WORKS ==================== -->
+  <section id="how-it-works" class="py-24 lg:py-32 bg-pearl relative">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+        <span class="text-xs font-semibold uppercase tracking-widest text-rose-gold-dark mb-3 block">Step-By-Step Guidance</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-deep-charcoal mb-5">
+          How Go Glow Simplifies Your Routine
+        </h2>
+        <div class="w-12 h-0.5 bg-rose-gold mx-auto mb-6"></div>
+        <p class="text-base text-charcoal-light font-light tracking-wide max-w-2xl mx-auto">
+          We handle the logistics, vetting, and booking, leaving you free to simply show up and look your absolute best.
+        </p>
+      </div>
+
+      <!-- Timeline (Desktop: Horizontal / Mobile: Vertical) -->
+      <div class="relative mt-16 max-w-5xl mx-auto reveal">
+        
+        <!-- Center line (Hidden on Mobile) -->
+        <div class="hidden md:block absolute top-1/2 left-0 right-0 h-0.5 bg-blush -translate-y-1/2 z-0"></div>
+
+        <div class="grid md:grid-cols-4 gap-12 md:gap-6 relative z-10">
+          
+          <!-- Step 1 -->
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-blush/20 relative md:text-center">
+            <!-- Counter Bubble -->
+            <div class="w-10 h-10 rounded-full bg-rose-gold text-white font-serif font-bold text-sm flex items-center justify-center absolute -top-5 left-6 md:left-1/2 md:-translate-x-1/2 shadow-md">
+              01
+            </div>
+            <div class="pt-4">
+              <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-2">Submit Inquiry</h3>
+              <p class="text-xs text-rose-gold-dark font-medium uppercase tracking-widest mb-3">Form or WhatsApp</p>
+              <p class="text-sm text-charcoal-light font-light leading-relaxed">
+                Fill out our clean web form or message our WhatsApp business number to share your basic schedule details and desired lifestyle focus.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-blush/20 relative md:text-center">
+            <!-- Counter Bubble -->
+            <div class="w-10 h-10 rounded-full bg-rose-gold text-white font-serif font-bold text-sm flex items-center justify-center absolute -top-5 left-6 md:left-1/2 md:-translate-x-1/2 shadow-md">
+              02
+            </div>
+            <div class="pt-4">
+              <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-2">Get Your Plan</h3>
+              <p class="text-xs text-rose-gold-dark font-medium uppercase tracking-widest mb-3">Custom Curation</p>
+              <p class="text-sm text-charcoal-light font-light leading-relaxed">
+                Receive a tailored beauty, styling, and wellness roadmap detailing expert recommendations that fit your specific timeline, budget, and styles.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-blush/20 relative md:text-center">
+            <!-- Counter Bubble -->
+            <div class="w-10 h-10 rounded-full bg-rose-gold text-white font-serif font-bold text-sm flex items-center justify-center absolute -top-5 left-6 md:left-1/2 md:-translate-x-1/2 shadow-md">
+              03
+            </div>
+            <div class="pt-4">
+              <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-2">Seamless Bookings</h3>
+              <p class="text-xs text-rose-gold-dark font-medium uppercase tracking-widest mb-3">We Coordinate Partners</p>
+              <p class="text-sm text-charcoal-light font-light leading-relaxed">
+                We handle the booking logistics. Whether it's dermatologist bookings, hair appointments, or styling fit sessions, you bypass all administrative hassles.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-blush/20 relative md:text-center">
+            <!-- Counter Bubble -->
+            <div class="w-10 h-10 rounded-full bg-rose-gold text-white font-serif font-bold text-sm flex items-center justify-center absolute -top-5 left-6 md:left-1/2 md:-translate-x-1/2 shadow-md">
+              04
+            </div>
+            <div class="pt-4">
+              <h3 class="font-serif text-lg font-bold text-deep-charcoal mb-2">Relax &amp; Shine</h3>
+              <p class="text-xs text-rose-gold-dark font-medium uppercase tracking-widest mb-3">Automated Reminders</p>
+              <p class="text-sm text-charcoal-light font-light leading-relaxed">
+                Enjoy friendly, automated notifications, preparation instructions, and follow-ups. You arrive feeling relaxed, glowing, and fully prepared.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MEMBERSHIP & PRICING ==================== -->
+  <section id="pricing" class="py-24 lg:py-32 bg-white relative">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+        <span class="text-xs font-semibold uppercase tracking-widest text-rose-gold-dark mb-3 block">Membership Programs</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-deep-charcoal mb-5">
+          Select Your Level of Curation
+        </h2>
+        <div class="w-12 h-0.5 bg-rose-gold mx-auto mb-6"></div>
+        <p class="text-base text-charcoal-light font-light tracking-wide max-w-2xl mx-auto">
+          Choose the engagement level that integrates seamlessly with your lifestyle. From one-off high-value events to ongoing executive coaching.
+        </p>
+      </div>
+
+      <!-- Pricing Grid -->
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto items-stretch reveal">
+        
+        <!-- Trial Card -->
+        <div class="bg-pearl border border-blush/60 rounded-3xl p-8 flex flex-col justify-between hover-card-premium">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-charcoal-light/75">First Impression</span>
+            <h3 class="font-serif text-2xl font-bold text-deep-charcoal mt-2 mb-1">Consultation Service</h3>
+            <p class="text-sm text-rose-gold-dark font-medium mb-6">Initial Discovery Plan</p>
+            
+            <!-- Standard Fees Dropdown inside Trial -->
+            <div class="mb-5 bg-white border border-blush/50 rounded-xl p-3">
+              <label for="trial-fee-selector" class="block text-[10px] font-semibold uppercase tracking-wider text-charcoal-light/60 mb-1.5">View Standard Fees</label>
+              <div class="relative">
+                <select id="trial-fee-selector" class="w-full bg-pearl/20 text-xs text-charcoal-light font-medium py-1.5 pr-8 pl-1 outline-none cursor-pointer border-none appearance-none">
+                  <option value="1500" selected>Event Styling Consultation (1,500 LKR)</option>
+                  <option value="2000">Beauty Planning Session (2,000 LKR)</option>
+                  <option value="3000">Wardrobe Audit (3,000 LKR)</option>
+                  <option value="3500">Styling Consultation (3,500 LKR)</option>
+                </select>
+                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-1 text-charcoal-light/60">
+                  <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="border-b border-blush/40 pb-5 mb-5">
+              <div class="flex items-baseline justify-between">
+                <div>
+                  <span class="font-serif text-4xl font-bold text-deep-charcoal">Free</span>
+                  <span class="text-xs text-charcoal-light/60 tracking-wider">/ 1st Call</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-[10px] block text-charcoal-light/50 line-through" id="trial-standard-fee">Standard: 1,500 LKR</span>
+                  <span class="text-[10px] block text-emerald-600 font-semibold uppercase tracking-wider">Promo: Free</span>
+                </div>
+              </div>
+            </div>
+            
+            <ul class="space-y-3.5 mb-8">
+              <li class="flex items-center text-sm font-light">
+                <i data-lucide="check" class="text-rose-gold-dark w-4 h-4 mr-2.5 shrink-0"></i>
+                30-min lifestyle assessment
+              </li>
+              <li class="flex items-center text-sm font-light">
+                <i data-lucide="check" class="text-rose-gold-dark w-4 h-4 mr-2.5 shrink-0"></i>
+                Skin and hair type identification
+              </li>
+              <li class="flex items-center text-sm font-light">
+                <i data-lucide="check" class="text-rose-gold-dark w-4 h-4 mr-2.5 shrink-0"></i>
+                Preliminary multi-brand suggestions
+              </li>
+            </ul>
+          </div>
+          <a href="#inquiry" class="block w-full text-center border border-rose-gold text-rose-gold-dark hover:bg-rose-gold hover:text-white py-3 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300">
+            Book Complimentary Call
+          </a>
+        </div>
+
+        <!-- Premium Event Package (Highlighted & Interactive) -->
+        <div class="bg-blush-soft border-2 border-rose-gold rounded-3xl p-8 flex flex-col justify-between hover-card-premium relative shadow-md">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gold-gradient text-white text-[10px] font-bold tracking-widest uppercase px-4 py-1 rounded-full shadow-sm">
+            Signature Package
+          </div>
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-rose-gold-dark">Event Excellence</span>
+            <h3 class="font-serif text-2xl font-bold text-deep-charcoal mt-2 mb-1">Premium Package</h3>
+            <p class="text-sm text-rose-gold-dark font-medium mb-6">Event Prep &amp; Styling Timeline</p>
+            
+            <div class="border-b border-rose-gold/30 pb-5 mb-5">
+              <span id="premium-price-display" class="font-serif text-4xl font-bold text-deep-charcoal">4,000</span>
+              <span class="text-xs text-charcoal-light/60 font-semibold tracking-wider">LKR</span>
+              <span class="text-[10px] text-charcoal-light/60 tracking-wider block mt-1">Starting from 2,500 LKR base</span>
+            </div>
+
+            <!-- Dynamic checklist options -->
+            <p class="text-[10px] font-semibold uppercase tracking-wider text-charcoal-light/60 mb-3 text-left">Customize Services</p>
+            <ul class="space-y-3 mb-8 text-sm font-light text-left">
+              <li class="flex items-center">
+                <input type="checkbox" id="premium-opt-wedding" value="2000" checked class="premium-calc-cb w-4 h-4 accent-rose-gold border-rose-gold/30 rounded cursor-pointer mr-3">
+                <label for="premium-opt-wedding" class="cursor-pointer select-none text-xs flex justify-between w-full">
+                  <span>Bridal/Event Styling</span>
+                  <span class="font-semibold text-rose-gold-dark">+2,000 LKR</span>
+                </label>
+              </li>
+              <li class="flex items-center">
+                <input type="checkbox" id="premium-opt-wardrobe" value="1500" class="premium-calc-cb w-4 h-4 accent-rose-gold border-rose-gold/30 rounded cursor-pointer mr-3">
+                <label for="premium-opt-wardrobe" class="cursor-pointer select-none text-xs flex justify-between w-full">
+                  <span>Wardrobe &amp; Lookbook</span>
+                  <span class="font-semibold text-rose-gold-dark">+1,500 LKR</span>
+                </label>
+              </li>
+              <li class="flex items-center">
+                <input type="checkbox" id="premium-opt-bookings" value="1000" class="premium-calc-cb w-4 h-4 accent-rose-gold border-rose-gold/30 rounded cursor-pointer mr-3">
+                <label for="premium-opt-bookings" class="cursor-pointer select-none text-xs flex justify-between w-full">
+                  <span>VIP Priority Booking</span>
+                  <span class="font-semibold text-rose-gold-dark">+1,000 LKR</span>
+                </label>
+              </li>
+              <li class="flex items-center">
+                <input type="checkbox" id="premium-opt-schedule" value="500" checked class="premium-calc-cb w-4 h-4 accent-rose-gold border-rose-gold/30 rounded cursor-pointer mr-3">
+                <label for="premium-opt-schedule" class="cursor-pointer select-none text-xs flex justify-between w-full">
+                  <span>Countdown Schedule</span>
+                  <span class="font-semibold text-rose-gold-dark">+500 LKR</span>
+                </label>
+              </li>
+            </ul>
+          </div>
+          <a href="#inquiry" class="block w-full text-center bg-rose-gold hover:bg-rose-gold-dark text-white py-3.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 shadow-md">
+            Select Premium Styling
+          </a>
+        </div>
+
+        <!-- Monthly Subscription Card (Interactive Tiers) -->
+        <div class="bg-pearl border border-blush/60 rounded-3xl p-8 flex flex-col justify-between hover-card-premium">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-charcoal-light/75">Ongoing Luxury</span>
+            <h3 class="font-serif text-2xl font-bold text-deep-charcoal mt-2 mb-1">Monthly Retainer</h3>
+            <p class="text-sm text-rose-gold-dark font-medium mb-6">Full Lifestyle Concierge</p>
+            
+            <!-- Tier selector tabs -->
+            <div class="mb-5 bg-white border border-blush/50 rounded-xl p-1 flex">
+              <button type="button" class="sub-tier-btn flex-1 text-[11px] font-semibold py-2 rounded-lg transition-all duration-300 bg-blush-soft text-rose-gold-dark" data-price="1000" data-tier="Crystal">Crystal</button>
+              <button type="button" class="sub-tier-btn flex-1 text-[11px] font-semibold py-2 rounded-lg transition-all duration-300 text-charcoal-light/70 hover:text-rose-gold" data-price="2500" data-tier="Platinum">Platinum</button>
+              <button type="button" class="sub-tier-btn flex-1 text-[11px] font-semibold py-2 rounded-lg transition-all duration-300 text-charcoal-light/70 hover:text-rose-gold" data-price="5000" data-tier="VIP">VIP</button>
+            </div>
+
+            <div class="border-b border-blush/40 pb-5 mb-5">
+              <span id="sub-price-display" class="font-serif text-4xl font-bold text-deep-charcoal">1,000</span>
+              <span class="text-xs text-charcoal-light/60 tracking-wider">LKR / month</span>
+            </div>
+            
+            <!-- Dynamic features list -->
+            <ul id="sub-features-list" class="space-y-3.5 mb-8 min-h-[172px]">
+              <!-- Populated by JS -->
+            </ul>
+          </div>
+          <a href="#inquiry" class="block w-full text-center border border-rose-gold text-rose-gold-dark hover:bg-rose-gold hover:text-white py-3 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300">
+            Subscribe To Retainer
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CLIENT REVIEWS & FEEDBACK ==================== -->
+  <section id="reviews" class="py-24 lg:py-32 bg-pearl border-t border-blush/40 relative">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+        <span class="text-xs font-semibold uppercase tracking-widest text-rose-gold-dark mb-3 block">Member Experiences</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-deep-charcoal mb-5">
+          Reviews &amp; Client Feedback
+        </h2>
+        <div class="w-12 h-0.5 bg-rose-gold mx-auto mb-6"></div>
+        <p class="text-base text-charcoal-light font-light tracking-wide max-w-2xl mx-auto">
+          Read stories from Colombo's leading executives, brides, and busy professionals who have elevated their routine with Go Glow.
+        </p>
+      </div>
+
+      <!-- Reviews Grid Layout (2 Columns: Left is list of reviews, Right is write a review card) -->
+      <div class="grid lg:grid-cols-12 gap-12 items-start reveal">
+        <!-- Left: Testimonials Container -->
+        <div class="lg:col-span-7 space-y-6">
+          <div id="testimonials-list" class="space-y-6">
+            <!-- Testimonial 1 -->
+            <div class="bg-white border border-blush/40 p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-full bg-blush flex items-center justify-center font-bold text-rose-gold-dark text-sm">
+                    AD
+                  </div>
+                  <div>
+                    <h4 class="font-serif font-bold text-sm text-deep-charcoal">Anarkali D.</h4>
+                    <p class="text-[10px] text-charcoal-light/60 uppercase tracking-widest">Corporate Executive, Colombo 07</p>
+                  </div>
+                </div>
+                <div class="flex text-amber-400">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+              <p class="text-sm text-charcoal-light font-light leading-relaxed italic">
+                "Go Glow completely revamped my work wardrobe. The independent advice meant I got exactly what suited me, not what a boutique wanted to sell."
+              </p>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="bg-white border border-blush/40 p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-full bg-blush flex items-center justify-center font-bold text-rose-gold-dark text-sm">
+                    SP
+                  </div>
+                  <div>
+                    <h4 class="font-serif font-bold text-sm text-deep-charcoal">Sanduni P.</h4>
+                    <p class="text-[10px] text-charcoal-light/60 uppercase tracking-widest">Bride-to-be, Kandy</p>
+                  </div>
+                </div>
+                <div class="flex text-amber-400">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+              <p class="text-sm text-charcoal-light font-light leading-relaxed italic">
+                "The Event Prep Timeline took away all my wedding coordination stress. Every salon and dermatologist appointment was handled for me."
+              </p>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="bg-white border border-blush/40 p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300">
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-full bg-blush flex items-center justify-center font-bold text-rose-gold-dark text-sm">
+                    DR
+                  </div>
+                  <div>
+                    <h4 class="font-serif font-bold text-sm text-deep-charcoal">Dilini R.</h4>
+                    <p class="text-[10px] text-charcoal-light/60 uppercase tracking-widest">Working Mother &amp; Director, Colombo 03</p>
+                  </div>
+                </div>
+                <div class="flex text-amber-400">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+              <p class="text-sm text-charcoal-light font-light leading-relaxed italic">
+                "Managing a corporate career and motherhood is chaotic. Go Glow's monthly maintenance block-scheduling has returned hours of time to my week."
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Submit Feedback Card -->
+        <div class="lg:col-span-5 bg-white border border-blush/50 rounded-3xl p-8 shadow-md">
+          <h3 class="font-serif text-xl font-bold text-deep-charcoal mb-2">Share Your Feedback</h3>
+          <p class="text-xs text-charcoal-light font-light mb-6">
+            We value your experience! Submit your review below and help us constantly refine our VIP concierge desk.
+          </p>
+
+          <form id="feedback-form" class="space-y-4">
+            <!-- Name -->
+            <div>
+              <label for="review-name" class="block text-[10px] font-semibold uppercase tracking-wider text-charcoal-light/80 mb-1">Your Name</label>
+              <input type="text" id="review-name" name="name" placeholder="e.g. Ama Silva" required
+                class="w-full bg-pearl/30 border border-blush focus:border-rose-gold focus:bg-white rounded-xl px-4 py-2.5 text-xs font-light text-deep-charcoal outline-none transition-all duration-200">
+            </div>
+
+            <!-- Profession / Subtitle -->
+            <div>
+              <label for="review-role" class="block text-[10px] font-semibold uppercase tracking-wider text-charcoal-light/80 mb-1">Role / Location</label>
+              <input type="text" id="review-role" name="role" placeholder="e.g. Working Mother, Colombo 05" required
+                class="w-full bg-pearl/30 border border-blush focus:border-rose-gold focus:bg-white rounded-xl px-4 py-2.5 text-xs font-light text-deep-charcoal outline-none transition-all duration-200">
+            </div>
+
+            <!-- Rating Stars Selection -->
+            <div>
+              <label class="block text-[10px] font-semibold uppercase tracking-wider text-charcoal-light/80 mb-1">Your Rating</label>
+              <div class="flex space-x-1.5 text-amber-400" id="rating-stars-container">
+                <button type="button" class="rating-star-btn focus:outline-none transition-transform hover:scale-110" data-val="1">
+                  <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                </button>
+                <button type="button" class="rating-star-btn focus:outline-none transition-transform hover:scale-110" data-val="2">
+                  <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                </button>
+                <button type="button" class="rating-star-btn focus:outline-none transition-transform hover:scale-110" data-val="3">
+                  <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                </button>
+                <button type="button" class="rating-star-btn focus:outline-none transition-transform hover:scale-110" data-val="4">
+                  <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                </button>
+                <button type="button" class="rating-star-btn focus:outline-none transition-transform hover:scale-110" data-val="5">
+                  <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                </button>
+              </div>
+              <input type="hidden" id="review-rating" name="rating" value="5">
+            </div>
+
+            <!-- Comments -->
+            <div>
+              <label for="review-comment" class="block text-[10px] font-semibold uppercase tracking-wider text-charcoal-light/80 mb-1">Comments / Feedback</label>
+              <textarea id="review-comment" name="comment" rows="3" placeholder="Tell us how we did..." required
+                class="w-full bg-pearl/30 border border-blush focus:border-rose-gold focus:bg-white rounded-xl px-4 py-2.5 text-xs font-light text-deep-charcoal outline-none transition-all duration-200 resize-none"></textarea>
+            </div>
+
+            <!-- Submit button -->
+            <button type="submit" class="w-full bg-rose-gold hover:bg-rose-gold-dark text-white font-semibold uppercase tracking-wider text-xs py-3.5 rounded-xl transition-all duration-300 shadow-sm">
+              Submit Review
+            </button>
+            
+            <div id="feedback-success" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] p-3 rounded-xl flex items-center">
+              <i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 mr-2 shrink-0"></i>
+              <span>Thank you! Your feedback has been posted live below.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INQUIRY FORM & FOOTER ==================== -->
+  <section id="inquiry" class="py-24 bg-blush-soft border-t border-blush/40 relative">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        
+        <!-- Left Side: Mission & Contact Details -->
+        <div class="lg:col-span-5 space-y-8 reveal">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-widest text-rose-gold-dark mb-3 block">Elevate Your Lifestyle</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-deep-charcoal mb-4">
+              Begin Your Styling Journey
+            </h2>
+            <div class="w-12 h-0.5 bg-rose-gold mb-6"></div>
+            <p class="text-base text-charcoal-light font-light leading-relaxed">
+              We look forward to creating your personalized beauty, styling, and wellness roadmap. Let us handle the details while you command the room.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-center space-x-4">
+              <div class="w-10 h-10 rounded-full bg-white border border-blush/50 flex items-center justify-center text-rose-gold-dark">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs text-charcoal-light/60 uppercase tracking-widest">Email Enquiries</p>
+                <a href="mailto:goglowconcierge@gmail.com" class="text-sm font-medium text-deep-charcoal hover:text-rose-gold">goglowconcierge@gmail.com</a>
+              </div>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+              <div class="w-10 h-10 rounded-full bg-white border border-blush/50 flex items-center justify-center text-rose-gold-dark">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs text-charcoal-light/60 uppercase tracking-widest">Colombo Concierge Desk</p>
+                <a href="tel:+94762768184" class="text-sm font-medium text-deep-charcoal hover:text-rose-gold">+94 (76) 276 8184</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links Placeholders -->
+          <div class="space-y-3">
+            <p class="text-xs text-charcoal-light/60 uppercase tracking-widest">Follow the Glow</p>
+            <div class="flex space-x-4">
+              <a href="#" class="w-10 h-10 rounded-full bg-white border border-blush/50 flex items-center justify-center text-charcoal-light hover:text-rose-gold hover:border-rose-gold transition-colors duration-200" aria-label="Instagram">
+                <i data-lucide="instagram" class="w-5 h-5"></i>
+              </a>
+              <a href="#" class="w-10 h-10 rounded-full bg-white border border-blush/50 flex items-center justify-center text-charcoal-light hover:text-rose-gold hover:border-rose-gold transition-colors duration-200" aria-label="Facebook">
+                <i data-lucide="facebook" class="w-5 h-5"></i>
+              </a>
+              <a href="#" class="w-10 h-10 rounded-full bg-white border border-blush/50 flex items-center justify-center text-charcoal-light hover:text-rose-gold hover:border-rose-gold transition-colors duration-200" aria-label="TikTok">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.8 2.97 1.95 3.97.98.81 2.21 1.25 3.49 1.25V8.2a7.3 7.3 0 0 1-3.66-1.1c-.17-.1-.32-.2-.48-.32v7.1c0 1.91-.71 3.75-2 5.12-2.18 2.24-5.69 2.76-8.47 1.2-2.48-1.39-3.76-4.24-3.14-7.05.51-2.28 2.3-4.14 4.6-4.67.62-.14 1.26-.17 1.9-.1v3.24a4.11 4.11 0 0 0-2.31 1.34c-1.12 1.31-.95 3.32.36 4.43 1.13.97 2.82.95 3.92-.05.65-.6.98-1.46.97-2.33v-13c-.01 0-.01-.01-.01-.02z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Clean Inquiry Input Form -->
+        <div class="lg:col-span-7 bg-white p-8 lg:p-10 rounded-3xl border border-blush/50 shadow-md reveal">
+          <h3 class="font-serif text-2xl font-bold text-deep-charcoal mb-2">Request Consultation</h3>
+          <p class="text-sm text-charcoal-light font-light mb-8">
+            Tell us about your requirements, and a concierge specialist will follow up to outline your initial customized plan.
+          </p>
+
+          <form id="inquiry-form" class="space-y-6">
+            <!-- Name Input -->
+            <div>
+              <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-light/80 mb-2">Your Name</label>
+              <input type="text" id="client-name" name="name" placeholder="e.g. Priyanthi Perera" required
+                class="w-full bg-pearl/50 border border-blush focus:border-rose-gold focus:bg-white rounded-xl px-5 py-3.5 text-sm font-light text-deep-charcoal placeholder-charcoal-light/45 outline-none transition-all duration-200">
+            </div>
+
+            <!-- WhatsApp Number Input -->
+            <div>
+              <label for="client-whatsapp" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-light/80 mb-2">WhatsApp Contact Number</label>
+              <input type="tel" id="client-whatsapp" name="whatsapp" placeholder="e.g. +94 77 123 4567" required
+                class="w-full bg-pearl/50 border border-blush focus:border-rose-gold focus:bg-white rounded-xl px-5 py-3.5 text-sm font-light text-deep-charcoal placeholder-charcoal-light/45 outline-none transition-all duration-200">
+            </div>
+
+            <!-- Desired Service Dropdown -->
+            <div>
+              <label for="client-service" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-light/80 mb-2">Desired Concierge Service</label>
+              <div class="relative">
+                <select id="client-service" name="service" required
+                  class="w-full bg-pearl/50 border border-blush focus:border-rose-gold focus:bg-white rounded-xl px-5 py-3.5 text-sm font-light text-deep-charcoal outline-none appearance-none transition-all duration-200 cursor-pointer">
+                  <option value="" disabled selected>Select a service option...</option>
+                  <optgroup label="Consultation Services">
+                    <option value="Styling Consultation (3,500 LKR)">Styling Consultation (3,500 LKR)</option>
+                    <option value="Wardrobe Audit (3,000 LKR)">Wardrobe Audit (3,000 LKR)</option>
+                    <option value="Beauty Planning Session (2,000 LKR)">Beauty Planning Session (2,000 LKR)</option>
+                    <option value="Event Styling Consultation (1,500 LKR)">Event Styling Consultation (1,500 LKR)</option>
+                  </optgroup>
+                  <optgroup label="Premium Packages">
+                    <option value="Premium Event Package (Starts at 2,500 LKR)">Premium Event Package (Starts at 2,500 LKR)</option>
+                  </optgroup>
+                  <optgroup label="Monthly Retainer Plans">
+                    <option value="Crystal Retainer Plan (1,000 LKR)">Crystal Retainer Plan (1,000 LKR/mo)</option>
+                    <option value="Platinum Retainer Plan (2,500 LKR)">Platinum Retainer Plan (2,500 LKR/mo)</option>
+                    <option value="VIP Retainer Plan (5,000 LKR)">VIP Retainer Plan (5,000 LKR/mo)</option>
+                  </optgroup>
+                </select>
+                <!-- Custom Arrow -->
+                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-charcoal-light/60">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="w-full bg-rose-gold hover:bg-rose-gold-dark text-white font-semibold uppercase tracking-wider text-xs py-4.5 rounded-xl shadow-md transition-all duration-300">
+              Submit &amp; Chat on WhatsApp
+            </button>
+
+            <!-- Success / Error Alerts -->
+            <div id="form-success" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm p-4 rounded-xl flex items-center">
+              <i data-lucide="check-circle" class="w-5 h-5 text-emerald-600 mr-3 shrink-0"></i>
+              <span>Information logged! Redirecting to WhatsApp to complete your request...</span>
+            </div>
+            <div id="form-error" class="hidden bg-rose-50 border border-rose-200 text-rose-800 text-sm p-4 rounded-xl flex items-center">
+              <i data-lucide="alert-circle" class="w-5 h-5 text-rose-600 mr-3 shrink-0"></i>
+              <span>Something went wrong. Please check your details and try again.</span>
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Professional Footer -->
+      <footer class="mt-24 pt-12 border-t border-blush/40 flex flex-col md:flex-row items-center justify-between text-xs text-charcoal-light/60 font-light tracking-wide space-y-6 md:space-y-0">
+        <div class="max-w-md text-center md:text-left space-y-2">
+          <p class="font-medium text-deep-charcoal text-sm font-serif">Go Glow Concierge</p>
+          <p class="leading-relaxed">
+            Objective, brand-agnostic styling guidance and custom management for high-performing professional women. Based in Colombo, Sri Lanka.
+          </p>
+        </div>
+        <div class="flex flex-col items-center md:items-end space-y-2">
+          <p>&copy; 2026 Go Glow. All rights reserved.</p>
+          <div class="flex space-x-4">
+            <a href="#" class="hover:text-rose-gold">Privacy Policy</a>
+            <span>•</span>
+            <a href="#" class="hover:text-rose-gold">Terms of Service</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ==================== FLOATING STICKY WHATSAPP BUTTON ==================== -->
+  <a id="floating-whatsapp" href="#" target="_blank" aria-label="Chat with Go Glow on WhatsApp"
+    class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition-all duration-300 hover:scale-110 focus:outline-none animate-float">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.863-9.864.002-2.637-1.019-5.117-2.875-6.974C16.592 1.892 14.11 1.87 11.99 1.872c-5.437 0-9.86 4.42-9.863 9.864-.001 1.702.461 3.351 1.341 4.79l-.988 3.605 3.702-.97zM16.57 14.86c-.27-.135-1.595-.788-1.843-.878-.248-.09-.43-.135-.61.135-.18.27-.7.878-.857 1.057-.158.18-.315.202-.585.068-.27-.135-1.138-.42-2.167-1.34-.8-.713-1.34-1.596-1.498-1.867-.158-.27-.017-.417.118-.552.12-.12.27-.315.405-.473.135-.158.18-.27.27-.45.09-.18.045-.337-.023-.473-.068-.135-.61-1.474-.836-2.016-.22-.53-.44-.457-.61-.466-.157-.008-.338-.01-.52-.01-.18 0-.473.068-.72.338-.248.27-.946.924-.946 2.253 0 1.33.967 2.614 1.1 2.794.135.18 1.9 2.9 4.606 4.07.643.278 1.144.444 1.536.568.644.205 1.23.176 1.692.107.514-.077 1.594-.652 1.82-1.25.226-.6.226-1.114.158-1.222-.068-.108-.248-.158-.518-.293z"/>
+    </svg>
+  </a>
+
+  <!-- Initialize Lucide Icons & Custom scripts -->
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Initialize icons
+    lucide.createIcons();
+  </script>
+</body>
+</html>
